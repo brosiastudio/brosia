@@ -275,3 +275,5 @@ figcaption { margin-top: 10px; font-size: 13px; font-weight: 900; letter-spacing
 .imgtext .text { display: flex; flex-direction: column; gap: 18px; max-width: 560px; text-align: left; }
 @media (max-width: 900px) { .imgtext { grid-template-columns: 1fr; gap: 24px; } }
 @media (max-width: 720px) { .imgtext { padding: 0 var(--pad) 28px; } }
+.r23 { aspect-ratio: 2 / 3; } .r78 { aspect-ratio: 7 / 8; }
+@media (max-width: 720px) { .block .cols[style] { grid-template-columns: 1fr !important; } }
