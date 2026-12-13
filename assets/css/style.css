@@ -124,7 +124,8 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 .meta dd { font-weight: 500; }
 .meta a { font-weight: 700; text-decoration: underline; }
 
-.block { padding: 0 var(--pad) 72px; }
+.block { padding: 0 var(--pad) 24px; }
+.block:last-of-type { padding-bottom: 0; }
 .block > .label { margin-bottom: 12px; }
 .cols { display: grid; gap: 16px; }
 .cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -142,7 +143,7 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 .split .media { flex: 1 1 560px; }
 figcaption { margin-top: 10px; font-size: 13px; font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase; }
 
-.highlight { margin: 0 var(--pad) 72px; background: var(--red); color: var(--white); padding: 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; }
+.highlight { margin: 24px var(--pad) 0; background: var(--red); color: var(--white); padding: 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; }
 .highlight .text { flex: 1 1 340px; display: flex; flex-direction: column; gap: 14px; }
 .highlight h2 { font-size: 44px; line-height: 0.95; font-weight: 900; }
 .highlight p { font-size: 17px; line-height: 1.6; font-weight: 500; }
@@ -152,7 +153,7 @@ figcaption { margin-top: 10px; font-size: 13px; font-weight: 900; letter-spacing
 
 .reel-label { font-size: 14px; font-weight: 900; margin-bottom: 10px; }
 
-.project-nav { padding: 56px var(--pad); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+.project-nav { padding: 48px var(--pad) 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
 .project-nav .all { font-size: 13px; font-weight: 900; letter-spacing: 0.1em; text-decoration: underline; text-underline-offset: 5px; }
 .project-nav .spacer { min-width: 120px; }
 
@@ -268,3 +269,9 @@ figcaption { margin-top: 10px; font-size: 13px; font-weight: 900; letter-spacing
 /* Accueil : sur ordinateur, le slogan remplace le nom en haut à gauche */
 @media (min-width: 721px) { .home .site-header .brand { display: none; } }
 .marquee-wrap { overflow: hidden; padding: 8px 0; }
+
+/* Image à gauche, texte à droite */
+.imgtext { padding: 0 var(--pad) 24px; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 48px; align-items: center; }
+.imgtext .text { display: flex; flex-direction: column; gap: 18px; max-width: 560px; text-align: left; }
+@media (max-width: 900px) { .imgtext { grid-template-columns: 1fr; gap: 24px; } }
+@media (max-width: 720px) { .imgtext { padding: 0 var(--pad) 28px; } }
