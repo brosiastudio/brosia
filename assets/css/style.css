@@ -299,3 +299,9 @@ html.fr .lang-btn:hover .l-fr { display: none; } html.fr .lang-btn:hover .l-en {
 .cv .job-title { font-weight: 700; text-transform: uppercase; line-height: 1.35; }
 .cv .date { font-style: italic; margin-bottom: 6px; }
 .cv .sub { font-style: italic; font-weight: 600; margin-top: 8px; }
+
+/* ---------- Reels Instagram intégrés ---------- */
+.reels .instagram-media { min-width: 0 !important; max-width: 100% !important; width: 100% !important; margin: 0 !important; border: 1px solid rgba(230, 35, 53, 0.25) !important; border-radius: 12px !important; box-shadow: none !important; }
+.reels blockquote.instagram-media { min-height: 200px; background: var(--pink); }
+.reels blockquote.instagram-media a { color: var(--red); display: block; padding: 24px; }
+@media (max-width: 720px) { .reels { grid-template-columns: 1fr !important; } }
