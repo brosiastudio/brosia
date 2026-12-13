@@ -52,7 +52,7 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 }
 .hdr-left { justify-self: start; }
 .hdr-right { justify-self: end; display: flex; align-items: center; gap: 20px; }
-.site-header .tagline { font-size: 12px; line-height: 1.35; font-weight: 600; letter-spacing: 0.02em; max-width: 260px; }
+.site-header .tagline { font-size: 12px; line-height: 1.35; font-weight: 600; letter-spacing: 0.02em; white-space: nowrap; }
 .site-header .brand { font-size: 14px; font-weight: 900; letter-spacing: 0.06em; padding: 12px 0; }
 .nav { display: flex; justify-content: center; gap: 48px; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; }
 .nav > a, .nav .work-btn { padding: 12px 0; }
