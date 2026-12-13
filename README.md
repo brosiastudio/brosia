@@ -42,12 +42,13 @@ Dépose un fichier `.mp4` dans `assets/video/` avec ces noms (100 Mo maximum par
 - `noah-kahan-scroll.mp4` (enregistrement d'écran du site)
 - `alex-warren-updates-reel-trends.mp4`, `alex-warren-updates-reel-fan-interviews.mp4`, `alex-warren-updates-reel-vlogs.mp4`
 
-## Ajouter la police Thermal VF
+## Police Thermal VF (Adobe Fonts)
 
-Dépose ton fichier dans `assets/fonts/` en le renommant **`ThermalVF.woff2`** (ou `ThermalVF.ttf` / `ThermalVF.otf` selon ton fichier). Elle remplace automatiquement l'italique de secours (Instrument Serif) dans les titres : « MY *work* », « PLAY*ground* », « ABOUT *me* », le « & » de l'accueil et le bandeau.
-Si Thermal ne doit pas être en italique, ouvre `assets/css/style.css` et remplace `--display-style: italic;` par `--display-style: normal;`.
+Thermal VF est chargée depuis ton kit Adobe Fonts (`https://use.typekit.net/fga6fda.css`, présent dans chaque page). Elle sert aux mots en italique des titres : « MY *work* », « PLAY*ground* », « ABOUT *me* », le « & » de l'accueil et le bandeau.
 
-Vérifie que ta licence Thermal autorise l'usage sur un site web.
+**Important :** dans Adobe Fonts → *Web Projects*, ajoute le domaine **`brosiastudio.github.io`** à ton projet web, sinon la police ne s'affiche pas sur le site (Instrument Serif s'affiche à la place).
+
+Pour utiliser la version droite au lieu de l'italique, ouvre `assets/css/style.css` et remplace `--display-style: italic;` par `--display-style: normal;`.
 
 ## Ajouter ton CV
 
