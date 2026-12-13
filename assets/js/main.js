@@ -1,5 +1,14 @@
-// BROSIA — petits comportements du site
+// BROSIA - petits comportements du site
 (function () {
+  // Langue EN / FR (mémorisée dans le navigateur)
+  document.querySelectorAll('[data-lang-toggle]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var fr = document.documentElement.classList.toggle('fr');
+      document.documentElement.lang = fr ? 'fr' : 'en';
+      try { localStorage.setItem('lang', fr ? 'fr' : 'en'); } catch (e) {}
+    });
+  });
+
   // Menu Work (clic, en plus du survol)
   document.querySelectorAll('.work-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {

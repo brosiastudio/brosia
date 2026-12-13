@@ -279,3 +279,23 @@ figcaption { margin-top: 10px; font-size: 13px; font-weight: 900; letter-spacing
 @media (max-width: 720px) { .imgtext { padding: 0 var(--pad) 28px; } }
 .r23 { aspect-ratio: 2 / 3; } .r78 { aspect-ratio: 7 / 8; }
 @media (max-width: 720px) { .block .cols[style] { grid-template-columns: 1fr !important; } }
+
+/* ---------- Langues EN / FR ---------- */
+html.fr [lang="en"], html:not(.fr) [lang="fr"] { display: none !important; }
+.lang-btn { font: inherit; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: var(--red); background: none; border: 0; padding: 12px 0; cursor: pointer; }
+.lang-btn span { opacity: .4; transition: opacity .2s; }
+html:not(.fr) .lang-btn .l-en, html.fr .lang-btn .l-fr { opacity: 1; text-decoration: underline; text-underline-offset: 3px; }
+.lang-btn:hover span { opacity: 1; }
+.lang-mobile { display: none; }
+
+/* ---------- CV (about) ---------- */
+.cv ul { list-style: none; padding: 0; margin: 0; }
+.cv li { padding-left: 14px; position: relative; }
+.cv li::before { content: "-"; position: absolute; left: 0; }
+.cv .job { margin-bottom: 22px; }
+.cv .job-title { font-weight: 700; text-transform: uppercase; line-height: 1.35; }
+.cv .date { font-style: italic; margin-bottom: 6px; }
+.cv .sub { font-style: italic; font-weight: 600; margin-top: 8px; }
+@media (max-width: 720px) {
+  .lang-mobile { display: block; margin-left: auto; margin-right: 18px; }
+}
